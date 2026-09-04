@@ -1,4 +1,4 @@
-## Pilar Orozco del Moral
+## Pilar Orozco
 
 **Mobile Engineer — Kotlin, Jetpack Compose, cross-platform.** Madrid, Spain.
 I design, build and release my own apps. A few of them:
