@@ -1,18 +1,35 @@
 ## Pilar Orozco
 
-**Mobile Engineer — Kotlin, Jetpack Compose, cross-platform.** Madrid, Spain.
-I design, build and release my own apps. A few of them:
+**Mobile Engineer — Kotlin, Jetpack Compose, React Native.** Madrid, Spain.
+I design, build and release my own apps.
+
+### What I'm building with right now
+
+| | |
+|---|---|
+| **Android** | Kotlin · Jetpack Compose · MVVM + Clean Architecture · Hilt · Room |
+| **iOS & web** | React Native · Expo · TypeScript · SQLite |
+| **Backend** | Supabase (Postgres, auth, sync) |
+| **Desktop** | Rust — next up, not started yet |
+
+---
+
+### Okay — a quiet daily planner for ADHD brains
+
+One product, a native client where it matters: **native Android** in Kotlin + Compose, and
+**React Native + Expo** shared between **iOS and web**. Offline-first on local SQLite, with
+Supabase as the sync layer, so it works without an account. Desktop in **Rust** is planned.
+
+`Kotlin` `Jetpack Compose` `React Native` `Expo` `TypeScript` `SQLite` `Supabase` `Rust` —
+**live on the web**, Android in closed testing, iOS in development.
 
 ---
 
 ### Stackers — a focus app that holds you to the session
 
-You dial a session, put the phone down, and a tower grows out of the time you did not touch
-it. Leave early and it collapses into a grave on that month's field. Android will not let an
-app lock the device, so the session is enforced by inference: a foreground service owns the
-timer, elapsed time is recomputed from the wall clock so doze and process death cannot make it
-drift, and leaving is *detected*, not prevented — turning the screen off explicitly does not
-count. Offline-first on Room, synced to Supabase, and fully playable signed out.
+MVVM + Clean Architecture on Compose, Hilt for DI. A foreground service owns the timer and
+recomputes elapsed time from the wall clock, so doze and process death can't make it drift.
+Offline-first on Room, synced to Supabase.
 
 `Kotlin` `Jetpack Compose` `Room` `Hilt` `Supabase` — **live on Google Play**, iOS in
 development.
@@ -21,11 +38,9 @@ development.
 
 ### Moku — four daily puzzles that measure how you think
 
-Queens (logic), Tango (parity), Zip (planning) and Patches (semantic memory). Boards are
-generated deterministically from the date, so everyone plays the same puzzle, and a training
-mode replays the archive. Underneath, a session recorder logs the whole solve — placements,
-pauses, corrections — and each game emits a stable vector of cognitive metrics; the app hands
-it back as a four-axis strength radar and your rank against everyone who played that board.
+Boards generated deterministically from the date, so everyone plays the same one. A session
+recorder logs every move and pause, and each game reduces it to a vector of cognitive metrics
+ranked in Supabase.
 
 `React Native` `Expo` `TypeScript` `Supabase` — **live on Google Play**, iOS in development.
 
@@ -33,11 +48,7 @@ it back as a four-axis strength radar and your rank against everyone who played 
 
 ### Gender bias in psychiatric diagnosis — an interactive data story
 
-A scrollytelling visualisation of how psychiatric diagnosis differs systematically by sex,
-built on the Global Burden of Disease Study 2021. Six chapters, from the diagnosis-versus-
-prevalence gap by disorder to borderline personality disorder (75% women), under-diagnosed
-ADHD by age group, thirty years of trends on a slider, and a scatter correlating each
-country's Gender Inequality Index with its diagnostic gap. No framework — D3 charts wired to
+Scrollytelling over the Global Burden of Disease 2021 data. No framework: D3 charts wired to
 ScrollMagic and GSAP by hand.
 
 `D3.js v7` `ScrollMagic` `GSAP` `HTML/CSS` ·
