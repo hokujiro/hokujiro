@@ -11,8 +11,7 @@ I design, build and release my own apps.
 **React Native + Expo** shared between **iOS and web**. Offline-first on local SQLite, with
 Supabase as the sync layer, so it works without an account. Desktop in **Rust** is planned.
 
-`Kotlin` `Jetpack Compose` `React Native` `Expo` `TypeScript` `SQLite` `Supabase` `Rust` —
-**live on the web**, Android in closed testing, iOS in development.
+`Kotlin` `Jetpack Compose` `React Native` `Expo` `TypeScript` `SQLite` `Supabase` `Rust`
 
 ---
 
@@ -22,8 +21,7 @@ MVVM + Clean Architecture on Compose, Hilt for DI. A foreground service owns the
 recomputes elapsed time from the wall clock, so doze and process death can't make it drift.
 Offline-first on Room, synced to Supabase.
 
-`Kotlin` `Jetpack Compose` `Room` `Hilt` `Supabase` — **live on Google Play**, iOS in
-development.
+`Kotlin` `Jetpack Compose` `Room` `Hilt` `Supabase` 
 
 ---
 
@@ -48,5 +46,3 @@ ScrollMagic and GSAP by hand.
 
 ---
 
-I also do game jams whenever one comes up — 48 hours, a small team, and something playable by
-Sunday night.
