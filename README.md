@@ -5,18 +5,9 @@ I design, build and release my own apps.
 
 ### What I'm building with right now
 
-| | |
-|---|---|
-| **Android** | Kotlin · Jetpack Compose · MVVM + Clean Architecture · Hilt · Room |
-| **iOS & web** | React Native · Expo · TypeScript · SQLite |
-| **Backend** | Supabase (Postgres, auth, sync) |
-| **Desktop** | Rust — next up, not started yet |
-
----
-
 ### Okay — a quiet daily planner for ADHD brains
 
-One product, a native client where it matters: **native Android** in Kotlin + Compose, and
+**Native Android** in Kotlin + Compose, and
 **React Native + Expo** shared between **iOS and web**. Offline-first on local SQLite, with
 Supabase as the sync layer, so it works without an account. Desktop in **Rust** is planned.
 
