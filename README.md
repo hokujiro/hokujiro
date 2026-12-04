@@ -1,7 +1,8 @@
 ## Pilar Orozco
 
 **Mobile Engineer — Kotlin, Jetpack Compose, React Native.** Madrid, Spain.
-I design, build and release my own apps.
+I design, build and release my own apps at [distractionapps.com](https://distractionapps.com).
+[Portfolio](https://porozcom.me/)
 
 ### What I'm building with right now
 
@@ -11,7 +12,8 @@ I design, build and release my own apps.
 **React Native + Expo** shared between **iOS and web**. Offline-first on local SQLite, with
 Supabase as the sync layer, so it works without an account. Desktop in **Rust** is planned.
 
-`Kotlin` `Jetpack Compose` `React Native` `Expo` `TypeScript` `SQLite` `Supabase` `Rust`
+`Kotlin` `Jetpack Compose` `React Native` `Expo` `TypeScript` `SQLite` `Supabase` `Rust` ·
+[Website](https://okay.distractionapps.com)
 
 ---
 
@@ -21,7 +23,7 @@ MVVM + Clean Architecture on Compose, Hilt for DI. A foreground service owns the
 recomputes elapsed time from the wall clock, so doze and process death can't make it drift.
 Offline-first on Room, synced to Supabase.
 
-`Kotlin` `Jetpack Compose` `Room` `Hilt` `Supabase` 
+`Kotlin` `Jetpack Compose` `Room` `Hilt` `Supabase`
 
 ---
 
@@ -31,7 +33,8 @@ Boards generated deterministically from the date, so everyone plays the same one
 recorder logs every move and pause, and each game reduces it to a vector of cognitive metrics
 ranked in Supabase.
 
-`React Native` `Expo` `TypeScript` `Supabase` — **live on Google Play**, iOS in development.
+`React Native` `Expo` `TypeScript` `Supabase` — **live on Google Play**, iOS in development ·
+[Website](https://moku.distractionapps.com)
 
 ---
 
@@ -45,4 +48,3 @@ ScrollMagic and GSAP by hand.
 [Live](https://pilar-orozco.github.io/gender-bias-mental-health/)
 
 ---
-
